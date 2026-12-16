@@ -1,0 +1,22 @@
+---
+config:
+  flowchart:
+    curve: linear
+---
+graph TD;
+	__start__([<p>__start__</p>]):::first
+	planner(planner)
+	researcher(researcher)
+	evaluator(evaluator)
+	responder(responder)
+	__end__([<p>__end__</p>]):::last
+	__start__ --> planner;
+	evaluator -. &nbsp;retry&nbsp; .-> researcher;
+	evaluator -. &nbsp;respond&nbsp; .-> responder;
+	planner -. &nbsp;research&nbsp; .-> researcher;
+	planner -. &nbsp;respond&nbsp; .-> responder;
+	researcher --> evaluator;
+	responder --> __end__;
+	classDef default fill:#f2f0ff,line-height:1.2
+	classDef first fill-opacity:0
+	classDef last fill:#bfb6fc
