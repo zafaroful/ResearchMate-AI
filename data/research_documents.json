@@ -1,0 +1,27 @@
+
+[
+  {
+    "title": "AI in Healthcare - Research Notes",
+    "content": "AI applications in healthcare include medical image analysis, disease prediction, personalised treatment and administrative automation. Challenges include implementation costs, data quality and patient privacy.",
+    "source": "Local document: AI Healthcare Research Notes",
+    "keywords": ["AI", "healthcare", "benefits", "challenges", "medical", "disadvantages"]
+  },
+  {
+    "title": "Renewable Energy - Research Notes",
+    "content": "Solar and wind energy are renewable alternatives to fossil fuels. Their benefits include reduced emissions, while challenges include intermittency and energy storage requirements.",
+    "source": "Local document: Renewable Energy Research Notes",
+    "keywords": ["renewable", "energy", "solar", "wind", "benefits", "challenges"]
+  },
+  {
+    "title": "Cybersecurity - Research Notes",
+    "content": "Cybersecurity protects computer systems, networks and information. Common threats include phishing, malware and ransomware. Preventive measures include encryption and multi-factor authentication.",
+    "source": "Local document: Cybersecurity Research Notes",
+    "keywords": ["cybersecurity", "security", "malware", "phishing", "risk"]
+  },
+  {
+    "title": "Machine Learning - Research Notes",
+    "content": "Machine learning includes supervised learning, unsupervised learning and reinforcement learning. Applications include recommendation systems, classification and predictive analytics.",
+    "source": "Local document: Machine Learning Research Notes",
+    "keywords": ["machine learning", "AI", "data", "recommendation", "prediction"]
+  }
+]

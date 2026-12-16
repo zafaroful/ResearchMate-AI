@@ -1,0 +1,33 @@
+
+[
+  {
+    "title": "Artificial Intelligence in Healthcare",
+    "content": "Artificial intelligence can support medical diagnosis, disease detection, clinical decision-making and healthcare administration.",
+    "source": "https://www.who.int/health-topics/artificial-intelligence",
+    "keywords": ["AI", "artificial intelligence", "healthcare", "diagnosis", "benefits"]
+  },
+  {
+    "title": "AI Ethics and Governance in Healthcare",
+    "content": "AI adoption in healthcare raises concerns about patient privacy, algorithmic bias, transparency, accountability and patient safety.",
+    "source": "https://www.who.int/publications/i/item/9789240029200",
+    "keywords": ["AI", "healthcare", "risks", "challenges", "ethics", "disadvantages"]
+  },
+  {
+    "title": "Renewable Energy",
+    "content": "Renewable energy comes from natural sources including sunlight, wind and water. It can reduce dependence on fossil fuels.",
+    "source": "https://www.iea.org/energy-system/renewables",
+    "keywords": ["renewable", "energy", "solar", "wind", "environment"]
+  },
+  {
+    "title": "Cybersecurity Framework",
+    "content": "Cybersecurity frameworks help organisations identify, assess, manage and reduce cybersecurity risks.",
+    "source": "https://www.nist.gov/cyberframework",
+    "keywords": ["cybersecurity", "security", "risk", "technology"]
+  },
+  {
+    "title": "Introduction to Machine Learning",
+    "content": "Machine learning enables computer systems to learn patterns from data and make predictions without explicitly programming every decision.",
+    "source": "https://developers.google.com/machine-learning/crash-course",
+    "keywords": ["AI", "machine learning", "data", "prediction"]
+  }
+]
